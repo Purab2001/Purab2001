@@ -1,72 +1,38 @@
-<img src="https://github.com/Purab2001/Purab2001/blob/main/banner.webp" alt="Banner" width="100%" />
+<a href="https://www.abirshahadatpurab.me"><img src="./profile-banner.png" alt="Abir Shahadat Purab, full-stack developer. I design and build web, mobile and desktop products." width="100%" /></a>
 
-# Hi there, I'm Abir Shahadat Purab 👋
+# Hi, I'm Abir Shahadat Purab
 
-### Full-Stack Web Developer
+I'm a full-stack developer in Dhaka. I design and build software end to end: web apps, mobile and desktop apps, and the APIs and servers behind them.
 
-I build modern web applications, SaaS platforms, admin dashboards, and business systems using React, Next.js, Node.js, Laravel, and PostgreSQL.
+**Open to freelance projects.**
 
-My focus is on creating scalable products with clean architecture, intuitive user experiences, and maintainable codebases.
+[Portfolio](https://www.abirshahadatpurab.me) · [LinkedIn](https://www.linkedin.com/in/a-s-purab) · [Email](mailto:a.s.purab0@gmail.com) · [Facebook](https://www.facebook.com/abir.shahadat.1/)
 
-* 🚀 Building full-stack web applications from idea to production
-* 💻 Experienced with React, Next.js, TypeScript, Node.js, Laravel, Prisma, and PostgreSQL
-* 🏗️ Interested in SaaS products, admin systems, e-commerce platforms, and business automation
-* 📫 Reach me at: **[a.s.purab0@gmail.com](mailto:a.s.purab0@gmail.com)**
-* 🌐 Portfolio: **https://purab-webfolio.vercel.app**
+## Client and team work
 
----
+The code for these is private, so the links go to case studies.
 
-## 🌐 Connect With Me
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Crownvo](https://www.abirshahadatpurab.me/work/crownvo) | CRM and marketing platform, built with the Syncperson team | Next.js, Laravel, PostgreSQL, Redis |
+| [Litelancer](https://www.abirshahadatpurab.me/work/litelancer) | Freelance marketplace with a desktop time tracker | React, Electron, Express, MongoDB |
+| [Kolapata](https://www.abirshahadatpurab.me/work/kolapata) | Online ordering and delivery for a restaurant | React, Express, PostgreSQL |
+| [Menon Khan](https://www.abirshahadatpurab.me/work/menonkhan) | Portfolio, music store and business admin for a composer | Next.js, Prisma, PostgreSQL, Stripe |
+| [Qagoj](https://www.abirshahadatpurab.me/work/qagoj) | Business documents app for iOS and Android (in development) | Expo, React Native |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/a-s-purab)
+## Open code
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge\&logo=facebook\&logoColor=white)](https://www.facebook.com/abir.shahadat.1/)
+| Project | What it is | Links |
+| --- | --- | --- |
+| EazyCart | Multi-vendor marketplace with seller stores and Stripe | [Code](https://github.com/Purab2001/EazyCart) · [Live](https://geteazycart.vercel.app) |
+| PayNode | Payroll and employee management with role-based dashboards | [Code](https://github.com/Purab2001/Paynode_client) · [Live](https://paynode-2025.web.app) |
+| AscendAI | AI tools for writing, images and resume review | [Code](https://github.com/Purab2001/AscendAI) · [Live](https://ascend-ai-2025.vercel.app) |
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:a.s.purab0@gmail.com)
+## What I work with
 
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-React • Next.js • TypeScript • JavaScript • Tailwind CSS • React Query • React Hook Form • Zustand
-
-### Backend
-
-Node.js • Express.js • Laravel • PHP • REST APIs • JWT Authentication
-
-### Databases
-
-PostgreSQL • MySQL • MongoDB • Prisma
-
-### Cloud & DevOps
-
-Docker • Firebase • Vercel • Netlify • Render • AWS
-
-### Payments & Integrations
-
-Stripe • PayPal • Email Services • Authentication Systems
-
----
-
-## 🚀 Featured Projects
-
-| Project                                                    | Description                                                                                 |
-| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| **[EazyCart](https://github.com/Purab2001/EazyCart)**      | Multi-vendor e-commerce platform with authentication, payments, and marketplace management. |
-| **[AscendAI](https://github.com/Purab2001/AscendAI)**      | AI-powered platform built with modern full-stack technologies.                              |
-| **[Paynode](https://github.com/Purab2001/Paynode_client)** | Employee management and payroll platform with payment integration.                          |
-| **[QuickBlog](https://github.com/Purab2001/QuickBlog)**    | Blogging platform featuring AI-powered content workflows and media management.              |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Purab2001&theme=dark&hide_border=false&count_private=false" />
-  <br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Purab2001&theme=dark&hide_border=false" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Purab2001&theme=dark&hide_border=false&layout=compact" />
-</p>
+- **Web:** Next.js, React, TypeScript, Astro, Tailwind CSS, TanStack Query, Zustand
+- **Mobile and desktop:** React Native, Expo, Electron
+- **Backend:** Node.js, Express, Laravel, REST APIs, Socket.IO
+- **Data:** PostgreSQL, MySQL, MongoDB, Redis, Prisma, Firebase
+- **Payments and auth:** Stripe, PayPal, Clerk, Firebase Auth
+- **Infrastructure:** Docker, Nginx, Vercel, AWS
